@@ -44,7 +44,7 @@
         },
         {
           "lead": "Scalable Hybrid Data & Microservice Backbone:",
-          "text": "Built modular AI microservices and hybrid retrieval pipelines integrating SQL databases with Qdrant and pgvector for fast, reliable lookup and independent service scaling."
+          "text": "Built modular AI microservices and hybrid retrieval pipelines integrating SQL/FHIR clinical data with Qdrant and pgvector for fast, reliable lookup and independent service scaling."
         }
       ]
     },
@@ -280,10 +280,12 @@
         "Vue.js",
         "PostgreSQL",
         "pgvector",
+        "TimescaleDB",
         "Qdrant",
         "MongoDB",
+        "Cosmos DB",
+        "FHIR",
         "DuckDB",
-        "TimescaleDB",
         "Redis",
         "Pandas"
       ]
@@ -291,11 +293,12 @@
     {
       "category": "Cloud, GPU & MLOps",
       "items": [
-        "Microsoft Azure (Containers, AI Foundry, Cognitive Services, Blob Storage, Service Bus, Cosmos DB)",
+        "Microsoft Azure (Containers, AI Foundry, Cognitive Services, Blob Storage, Service Bus)",
+        "AWS",
+        "RunPod",
         "Docker",
         "vLLM",
         "Ray",
-        "RunPod",
         "Local GPU Clusters",
         "Linux (Ubuntu, CentOS)"
       ]
