@@ -1,0 +1,378 @@
+{
+  "variant": "01_English_Current_PhD-Candidate",
+  "name": "Arta Asadi",
+  "headline": "Senior AI Engineer — AI Engineering × Financial Intelligence",
+  "subheadline": "Production LLM & GenAI Systems | AI Solutions for Finance, Health & Risk | AI Ph.D. Candidate",
+  "contact": {
+    "email": "artaasd95@gmail.com",
+    "linkedin_label": "linkedin.com/in/arta-asadi-ai",
+    "linkedin_url": "https://www.linkedin.com/in/arta-asadi-ai/",
+    "github_label": "github.com/artaasd95",
+    "github_url": "https://github.com/artaasd95"
+  },
+  "focusAreas": [
+    "All",
+    "LLM Post-Training",
+    "Financial Risk",
+    "Production & Clinical AI"
+  ],
+  "summary": "Senior AI Engineer and AI Ph.D. Candidate (RLHF) specializing in production Agentic AI, Retrieval-Augmented Generation (RAG), LLM post-training, and quantitative financial modeling. Experienced in shipping user-facing AI products—from clinical billing and documentation assistants to stateful LangGraph workflows and reinforcement-learning trading and risk systems across healthcare, enterprise commerce, and financial markets.",
+  "experience": [
+    {
+      "company": "MediQo Health",
+      "role": "Senior AI Engineer",
+      "dates": "Sep 2025 – Present",
+      "tags": [
+        "Production & Clinical AI"
+      ],
+      "bullets": [
+        {
+          "lead": "Automated Medical Billing & Compliance Product:",
+          "text": "Designed and shipped a compliance-focused billing solution for Australian medical practitioners that automates complex primary and co-billing item selection—replacing a heavy, error-prone manual workflow and strengthening practitioner adoption and retention on the platform."
+        },
+        {
+          "lead": "Real-Time Clinical Knowledge & RAG Assistant:",
+          "text": "Architected production Retrieval-Augmented Generation (RAG) pipelines powering real-time, knowledge-intensive agentic workflows so practitioners receive reliable, context-aware guidance during clinical and billing decisions."
+        },
+        {
+          "lead": "Intelligent Clinical Documentation & Form Automation:",
+          "text": "Built goal-oriented practitioner assistants and AI document processors that turn patient–practitioner data into completed medical forms and automated PDFs, reducing manual administrative load."
+        },
+        {
+          "lead": "Product-Grade Stateful Agent Orchestration:",
+          "text": "Engineered dynamic, stateful reasoning workflows with LangGraph and LLMs on Microsoft Azure to deliver resilient, end-to-end clinical assistant experiences in production."
+        },
+        {
+          "lead": "Scalable Hybrid Data & Microservice Backbone:",
+          "text": "Built modular AI microservices and hybrid retrieval pipelines integrating SQL databases with Qdrant and pgvector for fast, reliable lookup and independent service scaling."
+        }
+      ]
+    },
+    {
+      "company": "Asus (Pinki-shop, Vida byte AI)",
+      "role": "Senior AI Developer",
+      "dates": "May 2025 – Aug 2025",
+      "tags": [
+        "Production & Clinical AI"
+      ],
+      "bullets": [
+        {
+          "lead": "Enterprise Sales & Support Agents:",
+          "text": "Architected multi-agent LangGraph chat solutions backed by pgvector and Qdrant to deliver personalized customer service, lead qualification, and product upselling across enterprise storefronts."
+        },
+        {
+          "lead": "Full-Stack AI Product Delivery:",
+          "text": "Containerized and orchestrated FastAPI/Docker microservices integrated with responsive Vue.js interfaces, turning retrieval and recommendation models into seamless customer-facing experiences."
+        },
+        {
+          "lead": "Personalized Recommendation Pipelines:",
+          "text": "Engineered AI-driven recommendation workflows tailored to shopper intent to improve customer support resolution and conversion journeys."
+        }
+      ]
+    },
+    {
+      "company": "Smart Land Solutions (SLS)",
+      "role": "Machine Learning Engineer — LLM & RAG Systems Designer",
+      "dates": "Oct 2024 – May 2025",
+      "tags": [
+        "Production & Clinical AI",
+        "LLM Post-Training"
+      ],
+      "bullets": [
+        {
+          "lead": "Agentic & Graph RAG Solutions:",
+          "text": "Designed and shipped production dynamic graph RAG and agentic RAG assistants (LangGraph, LangChain, Phidata, pgvector) to automate knowledge lookup and elevate customer interactions."
+        },
+        {
+          "lead": "Domain-Specific Open-Weight LLMs:",
+          "text": "Trained, fine-tuned, and deployed open-weight LLMs (LLaMA, Qwen) for specialized enterprise workflows including natural-language Text-to-SQL generation."
+        },
+        {
+          "lead": "Marketplace AI Microservices:",
+          "text": "Built FastAPI and Docker services serving production LLMs to streamline customer–supplier discovery and marketplace service delivery."
+        }
+      ]
+    },
+    {
+      "company": "MCI R&D Center",
+      "role": "Senior AI Engineer — Quantitative Finance",
+      "dates": "2022 – 2024",
+      "tags": [
+        "Financial Risk"
+      ],
+      "bullets": [
+        {
+          "lead": "AI Forex Trading Systems:",
+          "text": "Led end-to-end design, training, testing, and monitoring of ML and Reinforcement Learning Forex trading robots."
+        },
+        {
+          "lead": "Hybrid Quantitative Modeling:",
+          "text": "Combined Transformers, deep learning, probabilistic models, and analytical methods into hybrid risk-aware strategies focused on accuracy and drawdown control."
+        }
+      ]
+    },
+    {
+      "company": "DigiNext (Digikala Group)",
+      "role": "AI Engineer",
+      "dates": "2022",
+      "tags": [
+        "Production & Clinical AI",
+        "Financial Risk"
+      ],
+      "bullets": [
+        {
+          "lead": "Marketplace Dynamic Pricing:",
+          "text": "Designed a dynamic pricing and price-control mechanism for Digikala's collaborative online marketplace to mitigate seller-driven price volatility."
+        },
+        {
+          "lead": "Time-Series Transformer Pipelines:",
+          "text": "Built end-to-end data processing and time-series Transformer pipelines for product price modeling."
+        }
+      ]
+    },
+    {
+      "company": "Private Development Team",
+      "role": "Senior AI Engineer & Solana (Rust) Developer",
+      "dates": "2021 – 2023",
+      "tags": [
+        "Financial Risk",
+        "Production & Clinical AI"
+      ],
+      "bullets": [
+        {
+          "lead": "Decentralized Brokerage Core:",
+          "text": "Implemented a multi-component brokerage engine on Solana (Rust) with FastAPI backend services covering order management, order books, matching, and liquidity pools."
+        },
+        {
+          "lead": "AI Portfolio & Advisory Suite:",
+          "text": "Built integrated AI modules for portfolio analysis, AI-driven portfolio optimization, stock recommendations, and an analytical assistant chatbot."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "RAFT-LM",
+      "url": "https://github.com/artaasd95/raft-lm",
+      "badge": "GitHub",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "Hugging Face Transformers"
+      ],
+      "tags": [
+        "LLM Post-Training",
+        "Financial Risk"
+      ],
+      "desc": "Risk-aware LLM training framework designed to minimize unsafe and high-risk model outputs."
+    },
+    {
+      "name": "Scenario-Reasoner-LM",
+      "url": "https://github.com/artaasd95/scenario-reasoner-lm",
+      "badge": "GitHub",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "MCTS"
+      ],
+      "tags": [
+        "LLM Post-Training"
+      ],
+      "desc": "Training suite for building and executing scenario-based reasoning language models with Monte Carlo Tree Search."
+    },
+    {
+      "name": "TailWarp",
+      "url": "https://github.com/artaasd95/TailWarp",
+      "badge": "GitHub",
+      "tech": [
+        "Python",
+        "CUDA",
+        "PyTorch"
+      ],
+      "tags": [
+        "Financial Risk"
+      ],
+      "desc": "CUDA-accelerated quantitative toolkit for running fat-tail statistical and risk methods directly on GPU."
+    },
+    {
+      "name": "RADA",
+      "url": "https://github.com/artaasd95/RADA",
+      "badge": "GitHub",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "LLM Integration",
+        "Pydantic"
+      ],
+      "tags": [
+        "Financial Risk",
+        "Production & Clinical AI"
+      ],
+      "desc": "Risk-aware trading decision agent that evaluates downside risk prior to executing market actions."
+    },
+    {
+      "name": "LangGraph Chat System",
+      "url": "https://github.com/artaasd95/chat-bot-practice-langchain",
+      "badge": "GitHub",
+      "tech": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Vue.js",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "tags": [
+        "Production & Clinical AI"
+      ],
+      "desc": "Production-oriented conversational AI backbone with LangGraph flows and multi-LLM provider fallbacks."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Agentic AI & RAG",
+      "items": [
+        "LangGraph",
+        "LangChain",
+        "Phidata / Agno",
+        "CrewAI",
+        "Production Agentic Workflows",
+        "Graph RAG",
+        "OpenAI GPT Family",
+        "Qwen",
+        "LLaMA"
+      ]
+    },
+    {
+      "category": "LLM Post-Training & ML",
+      "items": [
+        "PyTorch",
+        "Reinforcement Learning",
+        "RLHF & Reward Design",
+        "Policy Optimization",
+        "Reasoning Policy Search",
+        "Megatron-LM",
+        "PyTorch FSDP",
+        "Mixed Precision",
+        "Transformers"
+      ]
+    },
+    {
+      "category": "Quantitative Finance & Risk",
+      "items": [
+        "Tail Risk & Tail Hedging",
+        "Fat-Tail & Power-Law Portfolios",
+        "Conformal Prediction",
+        "Portfolio Optimization",
+        "RL for Position Sizing & Stop Trailing",
+        "Time Series (sktime, PyOD)"
+      ]
+    },
+    {
+      "category": "Backend, Data & Vector DBs",
+      "items": [
+        "Python",
+        "C++ (CUDA — Beginner)",
+        "Rust (Solana)",
+        "FastAPI",
+        "Django",
+        "Streamlit",
+        "Vue.js",
+        "PostgreSQL",
+        "pgvector",
+        "Qdrant",
+        "MongoDB",
+        "DuckDB",
+        "TimescaleDB",
+        "Redis",
+        "Pandas"
+      ]
+    },
+    {
+      "category": "Cloud, GPU & MLOps",
+      "items": [
+        "Microsoft Azure (Containers, AI Foundry, Cognitive Services, Blob Storage, Service Bus, Cosmos DB)",
+        "Docker",
+        "vLLM",
+        "Ray",
+        "RunPod",
+        "Local GPU Clusters",
+        "Linux (Ubuntu, CentOS)"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. Candidate in Artificial Intelligence",
+      "school": "Islamic Azad University",
+      "detail": "Research Topic: Reinforcement Learning from Human Feedback (RLHF) in Large Language Models"
+    },
+    {
+      "degree": "M.Sc. in Computer Engineering — Artificial Intelligence",
+      "school": "Semnan University",
+      "detail": ""
+    },
+    {
+      "degree": "B.Sc. in Software Engineering",
+      "school": "Gonbad Kavous University",
+      "detail": ""
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Generative AI with Large Language Models",
+      "issuer": "Coursera · DeepLearning.AI",
+      "url": "https://coursera.org/share/4e177882335b3c516eb888492d1dbdd4"
+    },
+    {
+      "title": "Generative AI for Everyone",
+      "issuer": "Coursera · DeepLearning.AI",
+      "url": "https://coursera.org/share/ee225b4eb4d154c908ca665acd9032dd"
+    },
+    {
+      "title": "Advanced PyTorch Techniques and Applications",
+      "issuer": "Coursera · Packt",
+      "url": "https://coursera.org/verify/S0QIGV8G6RD5"
+    },
+    {
+      "title": "Unsupervised Learning, Recommenders, Reinforcement Learning",
+      "issuer": "Coursera · DeepLearning.AI",
+      "url": "https://coursera.org/share/d5fc202ec07fd420253eaf1a4309d0ae"
+    },
+    {
+      "title": "Calculus for Machine Learning and Data Science",
+      "issuer": "Coursera · DeepLearning.AI",
+      "url": "https://coursera.org/share/7febb34ff60df92c69f79c17978aa28d"
+    },
+    {
+      "title": "Introduction to Concurrent Programming with GPUs",
+      "issuer": "Coursera",
+      "url": "https://coursera.org/share/a62faa26a10637a9020af60343262e48"
+    },
+    {
+      "title": "Introduction to Financial Engineering and Risk Management",
+      "issuer": "Coursera",
+      "url": "https://coursera.org/share/3c84fc9d3aea7f456673384b4517409b"
+    },
+    {
+      "title": "Understanding Financial Markets",
+      "issuer": "Coursera · University of Geneva",
+      "url": "https://www.coursera.org/account/accomplishments/verify/V8AP4VCJRWGZ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+    },
+    {
+      "title": "Advanced Topics in Derivative Pricing",
+      "issuer": "Coursera",
+      "url": "https://coursera.org/share/72de2dcc9ba2c826ac381d9fdb994415"
+    },
+    {
+      "title": "Advanced Portfolio Construction and Analysis with Python",
+      "issuer": "Coursera · EDHEC",
+      "url": "https://coursera.org/share/215d9d627e179e321186602f2978005e"
+    },
+    {
+      "title": "Market Microstructure",
+      "issuer": "Coursera · Univ. di Napoli Federico II",
+      "url": "https://coursera.org/share/21d5669b469342a9b4419f4ed0156986"
+    }
+  ]
+}
