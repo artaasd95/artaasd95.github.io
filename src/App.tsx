@@ -1,8 +1,46 @@
 import { useEffect, useState } from "react";
 import resumeJson from "./data/resume.json";
-import type { ResumeData } from "./types";
+import liveJson from "./data/live.json";
+import type { LiveData, RepoMeta, ResumeData } from "./types";
 
 const resume = resumeJson as ResumeData;
+const live = liveJson as LiveData;
+
+const ORCID_ID = "0009-0005-0841-6953";
+const ORCID_URL = "https://orcid.org/0009-0005-0841-6953";
+
+function formatMonthYear(iso: string | null | undefined): string | null {
+  if (!iso) return null;
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return null;
+  return d.toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
+}
+
+function formatDay(iso: string | null | undefined): string {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric", timeZone: "UTC" });
+}
+
+function repoMetaFor(url: string | null): RepoMeta | null {
+  if (!url) return null;
+  const match = url.match(/github\.com\/artaasd95\/([^/#?]+)/i);
+  if (!match) return null;
+  const key = decodeURIComponent(match[1]).replace(/\.git$/i, "").toLowerCase();
+  const canonical = live.repoAliases?.[key] ?? key;
+  return live.repoMeta[canonical] ?? null;
+}
+
+function displaySummary(item: LiveData["recentActivity"][number]): string {
+  // Fallback entries read "Updated <repo> — <description>"; the repo name is already shown beside it.
+  const prefix = `Updated ${item.repo}`;
+  if (item.action === "updated" && item.summary.startsWith(prefix)) {
+    const rest = item.summary.slice(prefix.length).replace(/^\s*[—-]\s*/, "").trim();
+    return rest || "Repository updated";
+  }
+  return item.summary;
+}
 
 type Theme = "dark" | "light";
 
@@ -123,6 +161,9 @@ export default function App() {
             <a className="contact-pill" href={resume.contact.github_url} target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
+            <a className="contact-pill" href={ORCID_URL} target="_blank" rel="noreferrer" aria-label={`ORCID iD ${ORCID_ID}`}>
+              ORCID ↗
+            </a>
           </div>
         </section>
 
@@ -205,6 +246,8 @@ export default function App() {
           <div className="projects-grid">
             {resume.projects.map((proj) => {
               const matched = isMatch(proj.tags);
+              const meta = repoMetaFor(proj.url);
+              const updated = meta ? formatMonthYear(meta.pushedAt) : null;
               return (
                 <article key={proj.name} className={`project-card${matched ? "" : " dimmed"}`}>
                   <div>
@@ -228,18 +271,69 @@ export default function App() {
                     <p className="project-desc">{proj.desc}</p>
                   </div>
 
-                  <div className="tag-row">
-                    {proj.tech.map((t) => (
-                      <span key={t} className="tag-chip">
-                        {t}
-                      </span>
-                    ))}
+                  <div>
+                    <div className="tag-row">
+                      {proj.tech.map((t) => (
+                        <span key={t} className="tag-chip">
+                          {t}
+                        </span>
+                      ))}
+                    </div>
+
+                    {meta && (updated || meta.stars > 0) && (
+                      <div className="project-meta">
+                        {updated && <span>Updated {updated}</span>}
+                        {updated && meta.stars > 0 && (
+                          <span className="project-meta-sep" aria-hidden="true">
+                            ·
+                          </span>
+                        )}
+                        {meta.stars > 0 && (
+                          <span aria-label={`${meta.stars} GitHub star${meta.stars === 1 ? "" : "s"}`}>
+                            ★ {meta.stars}
+                          </span>
+                        )}
+                      </div>
+                    )}
                   </div>
                 </article>
               );
             })}
           </div>
         </section>
+
+        {/* Recent Public Activity */}
+        {live.recentActivity.length > 0 && (
+          <section id="activity" className="section">
+            <div className="section-header">
+              <h2 className="section-title">Recent Public Activity</h2>
+              <div className="section-rule" />
+              <span className="section-count">GitHub · public repos</span>
+            </div>
+
+            <ol className="activity-list">
+              {live.recentActivity.slice(0, 5).map((item) => (
+                <li key={`${item.repo}-${item.date}`} className="activity-item">
+                  <time className="activity-date" dateTime={item.date}>
+                    {formatDay(item.date)}
+                  </time>
+                  <span className="activity-sep" aria-hidden="true">
+                    ·
+                  </span>
+                  <a className="activity-repo" href={item.repoUrl} target="_blank" rel="noreferrer">
+                    {item.repo}
+                  </a>
+                  <span className="activity-sep" aria-hidden="true">
+                    ·
+                  </span>
+                  <a className="activity-summary" href={item.url || item.repoUrl} target="_blank" rel="noreferrer">
+                    {displaySummary(item)}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
         {/* Technical Skills */}
         <section id="skills" className="section">
@@ -292,6 +386,45 @@ export default function App() {
             ))}
           </div>
         </section>
+
+        {/* Publications (synced from ORCID at build time) */}
+        <section id="publications" className="section">
+          <div className="section-header">
+            <h2 className="section-title">Publications</h2>
+            <div className="section-rule" />
+            <a className="section-count section-count-link" href={ORCID_URL} target="_blank" rel="noreferrer">
+              ORCID ↗
+            </a>
+          </div>
+
+          {live.publications.length > 0 ? (
+            <ol className="pub-list">
+              {live.publications.map((pub) => (
+                <li key={`${pub.title}-${pub.year ?? ""}`} className="pub-item">
+                  <div className="pub-main">
+                    {pub.url ? (
+                      <a className="pub-title" href={pub.url} target="_blank" rel="noreferrer">
+                        {pub.title}
+                      </a>
+                    ) : (
+                      <span className="pub-title">{pub.title}</span>
+                    )}
+                    {pub.journal && <div className="pub-venue">{pub.journal}</div>}
+                  </div>
+                  {pub.year && <span className="pub-year">{pub.year}</span>}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p className="pub-empty">
+              Manuscripts currently in progress — published papers sync automatically from{" "}
+              <a href={ORCID_URL} target="_blank" rel="noreferrer">
+                ORCID ({ORCID_ID})
+              </a>
+              .
+            </p>
+          )}
+        </section>
       </main>
 
       <footer className="footer">
@@ -307,6 +440,9 @@ export default function App() {
             </a>
             <a href={resume.contact.github_url} target="_blank" rel="noreferrer">
               GitHub
+            </a>
+            <a href={ORCID_URL} target="_blank" rel="noreferrer">
+              ORCID
             </a>
             <a href="/assets/Arta_Asadi_Resume.pdf" download="Arta_Asadi_Resume.pdf">
               PDF

@@ -59,3 +59,39 @@ export interface ResumeData {
   education: EducationItem[];
   certifications: CertificationItem[];
 }
+
+export interface PublicationItem {
+  title: string;
+  journal: string | null;
+  year: string | null;
+  type: string | null;
+  url: string | null;
+}
+
+export interface ActivityItem {
+  repo: string;
+  repoUrl: string;
+  action: string;
+  summary: string;
+  date: string;
+  url: string;
+}
+
+export interface RepoMeta {
+  stars: number;
+  language: string | null;
+  pushedAt: string | null;
+  url: string;
+  description: string | null;
+}
+
+export interface LiveData {
+  syncedAt: string;
+  orcidId: string;
+  orcidUrl: string;
+  publications: PublicationItem[];
+  recentActivity: ActivityItem[];
+  activitySource?: string | null;
+  repoMeta: Record<string, RepoMeta>;
+  repoAliases?: Record<string, string>;
+}

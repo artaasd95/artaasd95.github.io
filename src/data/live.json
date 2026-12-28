@@ -1,0 +1,369 @@
+{
+  "syncedAt": "2026-12-28T12:04:48.071Z",
+  "orcidId": "0009-0005-0841-6953",
+  "orcidUrl": "https://orcid.org/0009-0005-0841-6953",
+  "publications": [
+    {
+      "title": "Intermittent earth fault detection in distribution network based on the voting classification technique",
+      "journal": "IET Conference Proceedings",
+      "year": "2023",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1049/icp.2023.0726"
+    }
+  ],
+  "recentActivity": [
+    {
+      "repo": "RADA",
+      "repoUrl": "https://github.com/artaasd95/RADA",
+      "action": "updated",
+      "summary": "Updated RADA — Risk-Aware Decision Agent-RADA",
+      "date": "2026-11-25T09:26:06Z",
+      "url": "https://github.com/artaasd95/RADA"
+    },
+    {
+      "repo": "wn-cardealer-chatbot",
+      "repoUrl": "https://github.com/artaasd95/wn-cardealer-chatbot",
+      "action": "updated",
+      "summary": "Updated wn-cardealer-chatbot",
+      "date": "2026-09-28T05:36:33Z",
+      "url": "https://github.com/artaasd95/wn-cardealer-chatbot"
+    },
+    {
+      "repo": "datetime-llm-skill",
+      "repoUrl": "https://github.com/artaasd95/datetime-llm-skill",
+      "action": "updated",
+      "summary": "Updated datetime-llm-skill — Simple skill to receive datetime and calendar for Agents",
+      "date": "2026-09-21T18:28:30Z",
+      "url": "https://github.com/artaasd95/datetime-llm-skill"
+    },
+    {
+      "repo": "SLM-skills",
+      "repoUrl": "https://github.com/artaasd95/SLM-skills",
+      "action": "updated",
+      "summary": "Updated SLM-skills — Agent skills for small and local models",
+      "date": "2026-08-11T07:36:31Z",
+      "url": "https://github.com/artaasd95/SLM-skills"
+    }
+  ],
+  "activitySource": "recent-repos",
+  "repoMeta": {
+    "artaasd95.github.io": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T11:34:03Z",
+      "url": "https://github.com/artaasd95/artaasd95.github.io",
+      "description": null
+    },
+    "artaasd95": {
+      "stars": 2,
+      "language": null,
+      "pushedAt": "2026-12-28T11:32:49Z",
+      "url": "https://github.com/artaasd95/artaasd95",
+      "description": "introduction"
+    },
+    "rada": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2026-11-25T09:26:06Z",
+      "url": "https://github.com/artaasd95/RADA",
+      "description": "Risk-Aware Decision Agent-RADA"
+    },
+    "wn-cardealer-chatbot": {
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2026-09-28T05:36:33Z",
+      "url": "https://github.com/artaasd95/wn-cardealer-chatbot",
+      "description": null
+    },
+    "datetime-llm-skill": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2026-09-21T18:28:30Z",
+      "url": "https://github.com/artaasd95/datetime-llm-skill",
+      "description": "Simple skill to receive datetime and calendar for Agents"
+    },
+    "slm-skills": {
+      "stars": 0,
+      "language": null,
+      "pushedAt": "2026-08-11T07:36:31Z",
+      "url": "https://github.com/artaasd95/SLM-skills",
+      "description": "Agent skills for small and local models"
+    },
+    "aa-intelligence-channel-materials": {
+      "stars": 0,
+      "language": null,
+      "pushedAt": "2026-08-07T11:59:10Z",
+      "url": "https://github.com/artaasd95/aa-intelligence-channel-materials",
+      "description": "The centralized and aggregated educational materials used in the aa-inteligence channel"
+    },
+    "raft-lm": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2026-07-19T14:28:48Z",
+      "url": "https://github.com/artaasd95/raft-lm",
+      "description": "Risk aware framework for training LLM"
+    },
+    "scenario-reasoner-lm": {
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2026-06-25T14:23:40Z",
+      "url": "https://github.com/artaasd95/scenario-reasoner-lm",
+      "description": "A training suite for LLM to reasoning in the different scenarios"
+    },
+    "chat-bot-rag-showcase": {
+      "stars": 4,
+      "language": "Python",
+      "pushedAt": "2026-06-23T19:30:43Z",
+      "url": "https://github.com/artaasd95/chat-bot-RAG-showcase",
+      "description": "A comprehensive AI-powered chat system built with modern microservices architecture, featuring LangGraph, FastAPI, and a beautiful Vue.js frontend. The system provides enterprise-grade chat capabilities with advanced AI integration, user management, and administrative controls."
+    },
+    "tailwarp": {
+      "stars": 1,
+      "language": "Cuda",
+      "pushedAt": "2026-06-15T10:10:03Z",
+      "url": "https://github.com/artaasd95/TailWarp",
+      "description": "CUDA based financial calculation suit"
+    },
+    "markdown-based-project-management": {
+      "stars": 0,
+      "language": null,
+      "pushedAt": "2026-05-11T09:13:40Z",
+      "url": "https://github.com/artaasd95/markdown-based-project-management",
+      "description": null
+    },
+    "arta-graph-commit": {
+      "stars": 0,
+      "language": null,
+      "pushedAt": "2026-01-03T16:50:29Z",
+      "url": "https://github.com/artaasd95/arta-graph-commit",
+      "description": null
+    },
+    "behflow": {
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2025-12-27T12:12:21Z",
+      "url": "https://github.com/artaasd95/Behflow",
+      "description": "Simple Todo task manager AI agent"
+    },
+    "ai-learnino-rag-content": {
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2025-12-16T16:44:16Z",
+      "url": "https://github.com/artaasd95/AI-Learnino-rag-content",
+      "description": "The content including codes and other materials of the lectures on the RAG"
+    },
+    "trae-ai-agents": {
+      "stars": 0,
+      "language": null,
+      "pushedAt": "2025-12-10T09:31:08Z",
+      "url": "https://github.com/artaasd95/trae-ai-agents",
+      "description": "Description of my Trae AI Agents"
+    },
+    "metatrader-5-market-depth-recorder": {
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2025-11-24T12:26:49Z",
+      "url": "https://github.com/artaasd95/metatrader-5-market-depth-recorder",
+      "description": null
+    },
+    "marginalized-sv-filter": {
+      "stars": 0,
+      "language": "C++",
+      "pushedAt": "2025-11-21T17:09:40Z",
+      "url": "https://github.com/artaasd95/marginalized-sv-filter",
+      "description": null
+    },
+    "quant-rag-data-engine": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2025-11-04T16:27:26Z",
+      "url": "https://github.com/artaasd95/Quant-RAG-data-engine",
+      "description": null
+    },
+    "paper-implementations-list": {
+      "stars": 2,
+      "language": null,
+      "pushedAt": "2025-10-09T10:43:10Z",
+      "url": "https://github.com/artaasd95/paper-implementations-list",
+      "description": "List of implementation (reproduce) of academic paper for educational purposes "
+    },
+    "neural-option-pricing": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2025-10-09T10:38:42Z",
+      "url": "https://github.com/artaasd95/neural-option-pricing",
+      "description": "Unofficial Implementation of paper Neural Options Pricing https://arxiv.org/pdf/2105.13320"
+    },
+    "arabic-qwen-base-finetuning": {
+      "stars": 3,
+      "language": "Python",
+      "pushedAt": "2025-10-03T18:57:52Z",
+      "url": "https://github.com/artaasd95/arabic-qwen-base-finetuning",
+      "description": null
+    },
+    "samples-showcase-list": {
+      "stars": 2,
+      "language": "HTML",
+      "pushedAt": "2025-08-21T14:28:34Z",
+      "url": "https://github.com/artaasd95/samples-showcase-list",
+      "description": "Comprehensive list of showcase and sample projects"
+    },
+    "requirements-based-development-workspace": {
+      "stars": 1,
+      "language": null,
+      "pushedAt": "2025-07-22T17:41:38Z",
+      "url": "https://github.com/artaasd95/requirements-based-development-workspace",
+      "description": "A starter template for requirements-driven software development, featuring a structured workspace with folders and documentation for requirements analysis, architecture design, implementation, testing, and deployment, plus AI agent guidance for end-to-end project delivery."
+    },
+    "postlytics-ai": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2025-07-16T15:41:31Z",
+      "url": "https://github.com/artaasd95/postlytics-ai",
+      "description": "Comprehensive, AI-powered social media analytics platform that transforms how businesses understand and optimize their social media presence."
+    },
+    "custom-llm-chatbot-sample": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-07-04T05:23:59Z",
+      "url": "https://github.com/artaasd95/Custom-LLM-chatbot-sample",
+      "description": "A comprehensive, production-ready Large Language Model (LLM) chatbot system with advanced training capabilities, multiple serving backends, and enterprise-grade monitoring."
+    },
+    "unified-lob-framework": {
+      "stars": 3,
+      "language": "Python",
+      "pushedAt": "2025-06-17T18:58:11Z",
+      "url": "https://github.com/artaasd95/unified-lob-framework",
+      "description": "Unified Framework for Multi-dimensional Queue-Reactive and Signal-Driven Models"
+    },
+    "mcts-preference-learning": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-06-14T12:09:51Z",
+      "url": "https://github.com/artaasd95/mcts-preference-learning",
+      "description": null
+    },
+    "regime-switching-heston-hullwhite": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-06-14T12:09:24Z",
+      "url": "https://github.com/artaasd95/regime-switching-heston-hullwhite",
+      "description": null
+    },
+    "hedge-or-not-to-hedge": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-06-14T12:08:53Z",
+      "url": "https://github.com/artaasd95/hedge-or-not-to-hedge",
+      "description": null
+    },
+    "mcts-process-supervision": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-06-14T12:08:11Z",
+      "url": "https://github.com/artaasd95/mcts-process-supervision",
+      "description": null
+    },
+    "chrematai": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-06-02T13:15:52Z",
+      "url": "https://github.com/artaasd95/Chrematai",
+      "description": "A comprehensive Python library for financial risk and return analysis, featuring advanced AI-powered insights and calculations. Chrematai empowers financial professionals, researchers, and developers with robust tools for quantitative finance and risk management."
+    },
+    "datagathering-forex": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-05-22T08:01:41Z",
+      "url": "https://github.com/artaasd95/datagathering-forex",
+      "description": null
+    },
+    "rap-music-generator": {
+      "stars": 2,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2025-05-18T14:15:25Z",
+      "url": "https://github.com/artaasd95/rap-music-generator",
+      "description": "The Rap Music Generator project is an innovative LLM-based tool designed to create rap lyrics. It offers multiple fine-tuning approaches to accommodate diverse rap generation techniques, providing users with a versatile platform for generating unique and stylistically varied content."
+    },
+    "research-sphere-mcp": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2025-05-16T11:37:35Z",
+      "url": "https://github.com/artaasd95/Research-Sphere-MCP",
+      "description": "Graph RAG research assistant"
+    },
+    "agentic-asset-recommender": {
+      "stars": 3,
+      "language": "Python",
+      "pushedAt": "2025-01-23T07:18:39Z",
+      "url": "https://github.com/artaasd95/agentic-asset-recommender",
+      "description": "Agentic RAG asset analysis and recommender"
+    },
+    "genai-apps-practices": {
+      "stars": 5,
+      "language": "Python",
+      "pushedAt": "2025-01-09T14:16:13Z",
+      "url": "https://github.com/artaasd95/GenAI-apps-practices",
+      "description": "Generative AI Apps Practices – A curated suite of hands-on generative AI projects showcasing best practices in prompt engineering, code repository interaction, legal document summarization, and financial statement analysis."
+    },
+    "prompt-engineering-practices": {
+      "stars": 3,
+      "language": null,
+      "pushedAt": "2024-12-28T18:16:23Z",
+      "url": "https://github.com/artaasd95/Prompt-Engineering-practices",
+      "description": null
+    },
+    "papercode_analyzer": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2024-12-26T08:20:46Z",
+      "url": "https://github.com/artaasd95/papercode_analyzer",
+      "description": null
+    },
+    "tail-rl-portfolio": {
+      "stars": 1,
+      "language": "Python",
+      "pushedAt": "2024-12-06T17:46:46Z",
+      "url": "https://github.com/artaasd95/tail-rl-portfolio",
+      "description": null
+    },
+    "ex-drl-pytorch": {
+      "stars": 1,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2024-10-25T17:10:48Z",
+      "url": "https://github.com/artaasd95/ex-drl-pytorch",
+      "description": "PyTorch Implementation of EX-DRL paper [Unofficial]"
+    },
+    "chp-lob": {
+      "stars": 1,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2024-10-19T15:09:08Z",
+      "url": "https://github.com/artaasd95/CHP-LOB",
+      "description": null
+    },
+    "simple-groq-chat": {
+      "stars": 2,
+      "language": "Python",
+      "pushedAt": "2024-10-16T15:44:50Z",
+      "url": "https://github.com/artaasd95/simple-Groq-chat",
+      "description": "Simple Grok chat-bot with history"
+    },
+    "price-tail-risk-sim": {
+      "stars": 2,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2024-08-28T18:13:51Z",
+      "url": "https://github.com/artaasd95/price-tail-risk-sim",
+      "description": "Simulation of tail risk noise and asset price"
+    },
+    "artadp": {
+      "stars": 1,
+      "language": null,
+      "pushedAt": "2021-12-18T09:02:06Z",
+      "url": "https://github.com/artaasd95/artadp",
+      "description": "Config files for my GitHub profile."
+    }
+  },
+  "repoAliases": {
+    "chat-bot-practice-langchain": "chat-bot-rag-showcase"
+  }
+}
