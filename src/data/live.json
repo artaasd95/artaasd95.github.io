@@ -1,16 +1,8 @@
 {
-  "syncedAt": "2026-12-28T12:04:48.071Z",
+  "syncedAt": "2026-12-28T12:21:13.401Z",
   "orcidId": "0009-0005-0841-6953",
   "orcidUrl": "https://orcid.org/0009-0005-0841-6953",
-  "publications": [
-    {
-      "title": "Intermittent earth fault detection in distribution network based on the voting classification technique",
-      "journal": "IET Conference Proceedings",
-      "year": "2023",
-      "type": "journal-article",
-      "url": "https://doi.org/10.1049/icp.2023.0726"
-    }
-  ],
+  "publications": [],
   "recentActivity": [
     {
       "repo": "RADA",
@@ -50,7 +42,7 @@
     "artaasd95.github.io": {
       "stars": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-12-28T11:34:03Z",
+      "pushedAt": "2026-12-28T12:05:09Z",
       "url": "https://github.com/artaasd95/artaasd95.github.io",
       "description": null
     },

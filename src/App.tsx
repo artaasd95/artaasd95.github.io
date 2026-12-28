@@ -6,6 +6,13 @@ import type { LiveData, RepoMeta, ResumeData } from "./types";
 const resume = resumeJson as ResumeData;
 const live = liveJson as LiveData;
 
+// Rule: only show ORCID publications with year > 2025 (2026 and later).
+const MIN_PUBLICATION_YEAR = 2025;
+const publications = live.publications.filter((pub) => {
+  const year = Number.parseInt(pub.year ?? "", 10);
+  return Number.isFinite(year) && year > MIN_PUBLICATION_YEAR;
+});
+
 const ORCID_ID = "0009-0005-0841-6953";
 const ORCID_URL = "https://orcid.org/0009-0005-0841-6953";
 
@@ -165,7 +172,7 @@ export default function App() {
               ORCID ↗
             </a>
           </div>
-        </section>
+          </section>
 
         {/* Focus Filter */}
         <div className="filter-bar" role="region" aria-label="Focus area filter">
@@ -231,7 +238,7 @@ export default function App() {
               );
             })}
           </div>
-        </section>
+          </section>
 
         {/* Selected Projects */}
         <section id="projects" className="section">
@@ -300,7 +307,7 @@ export default function App() {
               );
             })}
           </div>
-        </section>
+          </section>
 
         {/* Recent Public Activity */}
         {live.recentActivity.length > 0 && (
@@ -350,7 +357,7 @@ export default function App() {
               </div>
             ))}
           </div>
-        </section>
+          </section>
 
         {/* Education & Certifications */}
         <section id="education" className="section">
@@ -385,9 +392,11 @@ export default function App() {
               </a>
             ))}
           </div>
-        </section>
+          </section>
 
-        {/* Publications (synced from ORCID at build time) */}
+        {/* Publications (synced from ORCID at build time; only works after 2025).
+            Omitted entirely when there is no qualifying publication. */}
+        {publications.length > 0 && (
         <section id="publications" className="section">
           <div className="section-header">
             <h2 className="section-title">Publications</h2>
@@ -397,34 +406,25 @@ export default function App() {
             </a>
           </div>
 
-          {live.publications.length > 0 ? (
-            <ol className="pub-list">
-              {live.publications.map((pub) => (
-                <li key={`${pub.title}-${pub.year ?? ""}`} className="pub-item">
-                  <div className="pub-main">
-                    {pub.url ? (
-                      <a className="pub-title" href={pub.url} target="_blank" rel="noreferrer">
-                        {pub.title}
-                      </a>
-                    ) : (
-                      <span className="pub-title">{pub.title}</span>
-                    )}
-                    {pub.journal && <div className="pub-venue">{pub.journal}</div>}
-                  </div>
-                  {pub.year && <span className="pub-year">{pub.year}</span>}
-                </li>
-              ))}
-            </ol>
-          ) : (
-            <p className="pub-empty">
-              Manuscripts currently in progress — published papers sync automatically from{" "}
-              <a href={ORCID_URL} target="_blank" rel="noreferrer">
-                ORCID ({ORCID_ID})
-              </a>
-              .
-            </p>
-          )}
-        </section>
+              <ol className="pub-list">
+                {publications.map((pub) => (
+                  <li key={`${pub.title}-${pub.year ?? ""}`} className="pub-item">
+                    <div className="pub-main">
+                      {pub.url ? (
+                        <a className="pub-title" href={pub.url} target="_blank" rel="noreferrer">
+                          {pub.title}
+                        </a>
+                      ) : (
+                        <span className="pub-title">{pub.title}</span>
+                      )}
+                      {pub.journal && <div className="pub-venue">{pub.journal}</div>}
+                    </div>
+                    {pub.year && <span className="pub-year">{pub.year}</span>}
+                  </li>
+                ))}
+              </ol>
+          </section>
+        )}
       </main>
 
       <footer className="footer">

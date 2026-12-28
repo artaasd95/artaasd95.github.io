@@ -91,7 +91,16 @@ function parseOrcidWorks(data) {
     });
   }
   pubs.sort((a, b) => b._sort.localeCompare(a._sort) || a.title.localeCompare(b.title));
-  return pubs.map(({ _sort, ...pub }) => pub);
+  // Rule: only show ORCID publications from 2026 onward (year > 2025).
+  return pubs.filter(isRecentPublication).map(({ _sort, ...pub }) => pub);
+}
+
+const MIN_PUBLICATION_YEAR = 2025;
+
+function isRecentPublication(pub) {
+  if (pub?.year === null || pub?.year === undefined || pub.year === "") return false;
+  const year = Number.parseInt(String(pub.year), 10);
+  return Number.isFinite(year) && year > MIN_PUBLICATION_YEAR;
 }
 
 // ---------- GitHub ----------
@@ -303,7 +312,8 @@ async function main() {
     syncedAt: new Date().toISOString(),
     orcidId: ORCID_ID,
     orcidUrl: ORCID_URL,
-    publications: previous?.publications ?? [],
+    // Also drop any pre-2026 entries cached from an earlier sync.
+    publications: (previous?.publications ?? []).filter(isRecentPublication),
     recentActivity: previous?.recentActivity ?? [],
     activitySource: previous?.activitySource ?? null,
     repoMeta: previous?.repoMeta ?? {},
@@ -312,7 +322,7 @@ async function main() {
 
   if (orcidResult.status === "fulfilled") {
     next.publications = orcidResult.value;
-    console.log(`[sync] ORCID: ${next.publications.length} public work(s).`);
+    console.log(`[sync] ORCID: ${next.publications.length} public work(s) after 2025.`);
   } else {
     console.warn(`[sync] ORCID unavailable (${orcidResult.reason?.message}); keeping previous publications.`);
   }
